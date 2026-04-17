@@ -1,0 +1,1 @@
+Creating a digital-style clock using Mickey Mouse hand graphics
